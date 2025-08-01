@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit&co Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="image/logo.png" alt="Logo" />
+      <span class="logo-text">Fit&co</span>
+    </div>
+    <nav>
+      <a class="nav-link" href="#home">Home</a>
+      <a class="nav-link" href="#profile">Our Profile</a>
+      <a class="nav-link" href="#portfolio">Portfolio</a>
+      <a class="nav-link" href="#contact">Message Us</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- Home Section -->
+    <section class="welcome" id="home">
+      <h2>Hi <span id="userName">[Name]</span>, Welcome To Fit&co's Website</h2>
+      <p>Discover how we bring fresh, organic goodness straight to your lifestyle</p>
+      <img src="image/Fitnco.png" alt="Company Banner" class="banner-img" />
+    </section>
+
+    <!-- Profile Section -->
+    <section class="profile" id="profile">
+      <div class="about-company">
+        <h3 class="section-title">About the Company</h3>
+        <p>
+          Fit&co is a wellness lifestyle brand that brings nature’s freshness to your table. Inspired by the values of sustainability and healthy living, we focus on cultivating fresh, organic produce and delivering it directly to consumers. Our approach emphasizes transparency, traceability, and a strong connection between growers and the community. Whether it’s vegetables, fruits, or grains, we ensure our offerings are both nourishing and environmentally responsible.
+        </p>
+      </div>
+
+      <div class="vision-mission">
+        <h3 class="section-title">Vision & Mission</h3>
+        <div class="vision-mission-wrapper">
+          <div class="vision">
+            <h4>Vision</h4>
+            <p>To be a leading innovator in the health and wellness industry by promoting balance, sustainability, and well-being.</p>
+          </div>
+          <div class="divider"></div>
+          <div class="mission">
+            <h4>Mission</h4>
+            <ul>
+              <li>Empower people to live healthier lives</li>
+              <li>Provide expert-led wellness experiences</li>
+              <li>Build a supportive and informed community</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Headquarters -->
+    <section class="hq">
+      <h3 class="section-title">Our Headquarters</h3>
+      <div class="cities">
+        <div class="city">
+          <div class="circle">
+            <img src="image/jakarta.png" alt="Jakarta" />
+          </div>
+          <p>Jakarta</p>
+        </div>
+        <div class="city">
+          <div class="circle">
+            <img src="image/bandung.png" alt="Bandung" />
+          </div>
+          <p>Bandung</p>
+        </div>
+        <div class="city">
+          <div class="circle">
+            <img src="image/surabaya.png" alt="Surabaya" />
+          </div>
+          <p>Surabaya</p>
+        </div>
+        <div class="city">
+          <div class="circle">
+            <img src="image/bali.png" alt="Bali" />
+          </div>
+          <p>Bali</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+      <h3 class="section-title">Our Portfolio</h3>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <img src="image/apps.png" alt="Fit&co Mobile Apps" />
+          <p>Fit&co Mobile Apps</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="image/produce.png" alt="From Farmers to Table" />
+          <p>From Farmers to Table</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="image/awards.png" alt="Consumers Choice Award" />
+          <p>Consumers Choice Award</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <h3 class="section-title">Message Us</h3>
+      <div class="contact-wrapper">
+        <form id="contactForm">
+          <div class="form-row">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" required />
+          </div>
+          <div class="form-row">
+            <label for="dob">Tanggal Lahir:</label>
+            <input type="date" id="dob" required />
+          </div>
+          <div class="form-row">
+            <label>Jenis Kelamin:</label>
+            <div class="radio-group">
+              <label><input type="radio" name="gender" value="Laki-Laki" required /> Laki-Laki</label>
+              <label><input type="radio" name="gender" value="Perempuan" /> Perempuan</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="message">Pesan:</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <div class="form-row full">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+        <div class="output" id="formOutput"></div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      Created by RevoU
+    </footer>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
